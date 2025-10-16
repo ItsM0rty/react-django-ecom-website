@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f2f2f2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e6e6e6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f0f0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="250" fill="url(#grad1)" stroke="#d9d9d9" stroke-width="2"/>
+  <circle cx="256" cy="256" r="70" fill="url(#grad2)" stroke="#d9d9d9" stroke-width="2"/>
+  <path d="M216,220 L296,220 C300.418278,220 304,223.581722 304,228 L304,284 C304,288.418278 300.418278,292 296,292 L216,292 C211.581722,292 208,288.418278 208,284 L208,228 C208,223.581722 211.581722,220 216,220 Z" fill="url(#grad2)" stroke="#d9d9d9" stroke-width="2"/>
+  <path d="M230,165 C230,156.163444 237.163444,149 246,149 L266,149 C274.836556,149 282,156.163444 282,165 L282,220 L230,220 L230,165 Z" fill="url(#grad2)" stroke="#d9d9d9" stroke-width="2"/>
+  <path d="M230,292 L282,292 L282,347 C282,355.836556 274.836556,363 266,363 L246,363 C237.163444,363 230,355.836556 230,347 L230,292 Z" fill="url(#grad2)" stroke="#d9d9d9" stroke-width="2"/>
+</svg>

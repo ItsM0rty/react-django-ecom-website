@@ -38,6 +38,14 @@ function Product({ product }) {
         </Card.Text>
         <div className="d-flex justify-content-between align-items-center">
           <span className="price">${product.price}</span>
+          {product.brandIcon && (
+            <img 
+              src={product.brandIcon} 
+              alt={product.brand} 
+              className="brand-icon" 
+              style={{ height: '20px', width: '20px', opacity: 0.7 }}
+            />
+          )}
         </div>
       </Card.Body>
     </Card>

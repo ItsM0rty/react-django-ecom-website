@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="alexagrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#333333;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="alexagrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00b0ff;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#0091ea;stop-opacity:0.6" />
+    </linearGradient>
+  </defs>
+  <!-- Alexa Body -->
+  <circle cx="256" cy="256" r="130" fill="url(#alexagrad1)" />
+  <circle cx="256" cy="256" r="120" fill="#111" />
+  
+  <!-- Top Button Panel -->
+  <circle cx="256" cy="256" r="90" fill="#222" />
+  
+  <!-- Blue Light Ring -->
+  <circle cx="256" cy="256" r="80" fill="none" stroke="url(#alexagrad2)" stroke-width="5" />
+  
+  <!-- Buttons -->
+  <circle cx="226" cy="226" r="10" fill="#444" />
+  <circle cx="286" cy="226" r="10" fill="#444" />
+  <rect x="226" y="266" width="60" height="10" rx="5" fill="#444" />
+  
+  <!-- Sound holes -->
+  <circle cx="236" cy="306" r="3" fill="#333" />
+  <circle cx="246" cy="306" r="3" fill="#333" />
+  <circle cx="256" cy="306" r="3" fill="#333" />
+  <circle cx="266" cy="306" r="3" fill="#333" />
+  <circle cx="276" cy="306" r="3" fill="#333" />
+</svg>
