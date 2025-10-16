@@ -7,8 +7,8 @@ function Footer(props) {
       <Container className="py-4">
         <Row className="gy-3">
           <Col md={4} className="footer-col">
-            <h5>Storefront</h5>
-            <div className="text-muted">Developed by Suyash Bhattarai</div>
+            <h5>React-Django-Ecom</h5>
+            <div className="text-muted">Modern E-commerce Platform</div>
           </Col>
           <Col md={4} className="footer-col">
             <h5>Shop</h5>
@@ -24,7 +24,7 @@ function Footer(props) {
           </Col>
         </Row>
         <Row>
-          <Col className="text-center pt-3 text-muted">© {new Date().getFullYear()} Storefront</Col>
+          <Col className="text-center pt-3 text-muted">© {new Date().getFullYear()} React-Django-Ecom</Col>
         </Row>
       </Container>
     </footer>

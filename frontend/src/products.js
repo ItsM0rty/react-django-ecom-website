@@ -2,8 +2,8 @@ const products = [
   {
     id: "1",
     name: "Airpods Wireless Bluetooth Headphones",
-    image: "/static/images/modern-airpods.svg",
-    brandIcon: "/static/icons/apple.svg",
+    image: "/image/modern-airpods.svg",
+    brandIcon: "/image/brands/apple.svg",
     description:
       "Bluetooth technology lets you connect it with compatible devices wirelessly High-quality AAC audio offers immersive listening experience Built-in microphone allows you to take calls while working",
     brand: "Apple",
@@ -16,8 +16,8 @@ const products = [
   {
     id: "2",
     name: "iPhone 11 Pro 256GB Memory",
-    image: "/static/images/modern-phone.svg",
-    brandIcon: "/static/icons/apple.svg",
+    image: "/image/modern-phone.svg",
+    brandIcon: "/image/brands/apple.svg",
     description:
       "Introducing the iPhone 11 Pro. A transformative triple-camera system that adds tons of capability without complexity. An unprecedented leap in battery life",
     brand: "Apple",
@@ -30,8 +30,8 @@ const products = [
   {
     id: "3",
     name: "Canon EOS 80D DSLR Camera",
-    image: "/static/images/modern-camera.svg",
-    brandIcon: "/static/icons/canon.svg",
+    image: "/image/modern-camera.svg",
+    brandIcon: "/image/brands/canon.svg",
     description:
       "Characterized by versatile imaging specs, the Canon EOS 80D further clarifies itself using a pair of robust focusing systems and an intuitive design",
     brand: "Canon",
@@ -44,8 +44,8 @@ const products = [
   {
     id: "4",
     name: "Sony Playstation 4 Pro White Version",
-    image: "/static/images/modern-playstation.svg",
-    brandIcon: "/static/icons/sony.svg",
+    image: "/image/modern-playstation.svg",
+    brandIcon: "/image/brands/sony.svg",
     description:
       "The ultimate home entertainment center starts with PlayStation. Whether you are into gaming, HD movies, television, music",
     brand: "Sony",
@@ -58,8 +58,8 @@ const products = [
   {
     id: "5",
     name: "Logitech G-Series Gaming Mouse",
-    image: "/static/images/modern-mouse.svg",
-    brandIcon: "/static/icons/logitech.svg",
+    image: "/image/modern-mouse.svg",
+    brandIcon: "/image/brands/logitech.svg",
     description:
       "Get a better handle on your games with this Logitech LIGHTSYNC gaming mouse. The six programmable buttons allow customization for a smooth playing experience",
     brand: "Logitech",
@@ -72,8 +72,8 @@ const products = [
   {
     id: "6",
     name: "Amazon Echo Dot 3rd Generation",
-    image: "/static/images/modern-alexa.svg",
-    brandIcon: "/static/icons/amazon.svg",
+    image: "/image/modern-alexa.svg",
+    brandIcon: "/image/brands/amazon.svg",
     description:
       "Meet Echo Dot - Our most popular smart speaker with a fabric design. It is our most compact smart speaker that fits perfectly into small space",
     brand: "Amazon",
